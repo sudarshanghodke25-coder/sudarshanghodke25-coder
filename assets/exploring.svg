@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 76" width="880" height="76" role="img" aria-labelledby="exp-title exp-desc">
+  <title id="exp-title">Currently Exploring Focus Areas</title>
+  <desc id="exp-desc">Four engineering focus tiles: AI and Machine Learning, Browser Extensions MV3, System Architecture, and UI/UX Design.</desc>
+
+  <!-- Tile 1: AI & Machine Learning -->
+  <g transform="translate(0, 4)">
+    <rect x="0" y="0" width="208" height="68" rx="12" fill="#0D1117" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="12" y="14" width="40" height="40" rx="10" fill="#161B22" stroke="#242938" stroke-width="1" />
+    <g transform="translate(22, 24)" fill="none" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="10" cy="4" r="2" />
+      <circle cx="4" cy="15" r="2" />
+      <circle cx="16" cy="15" r="2" />
+      <line x1="9" y1="6" x2="5" y2="13" />
+      <line x1="11" y1="6" x2="15" y2="13" />
+      <line x1="6" y1="15" x2="14" y2="15" />
+    </g>
+    <text x="64" y="31" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">AI &amp; ML</text>
+    <text x="64" y="49" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Models &amp; Workflows</text>
+  </g>
+
+  <!-- Tile 2: Browser Extensions -->
+  <g transform="translate(224, 4)">
+    <rect x="0" y="0" width="208" height="68" rx="12" fill="#0D1117" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="12" y="14" width="40" height="40" rx="10" fill="#161B22" stroke="#242938" stroke-width="1" />
+    <g transform="translate(22, 24)" fill="none" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="2" y="3" width="16" height="14" rx="2.5" />
+      <line x1="2" y1="7.5" x2="18" y2="7.5" />
+      <circle cx="5.5" cy="5.2" r="0.7" fill="#38BDF8" stroke="none" />
+      <circle cx="8" cy="5.2" r="0.7" fill="#38BDF8" stroke="none" />
+    </g>
+    <text x="64" y="31" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Extensions</text>
+    <text x="64" y="49" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Manifest V3 &amp; Web</text>
+  </g>
+
+  <!-- Tile 3: System Architecture -->
+  <g transform="translate(448, 4)">
+    <rect x="0" y="0" width="208" height="68" rx="12" fill="#0D1117" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="12" y="14" width="40" height="40" rx="10" fill="#161B22" stroke="#242938" stroke-width="1" />
+    <g transform="translate(22, 24)" fill="none" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="10 2 18 6.5 10 11 2 6.5 10 2" />
+      <polyline points="2 10.5 10 15 18 10.5" />
+      <polyline points="2 14.5 10 19 18 14.5" />
+    </g>
+    <text x="64" y="31" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Engineering</text>
+    <text x="64" y="49" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Clean Architecture</text>
+  </g>
+
+  <!-- Tile 4: UI/UX Systems -->
+  <g transform="translate(672, 4)">
+    <rect x="0" y="0" width="208" height="68" rx="12" fill="#0D1117" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="12" y="14" width="40" height="40" rx="10" fill="#161B22" stroke="#242938" stroke-width="1" />
+    <g transform="translate(22, 24)" fill="none" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="3" width="6" height="6" rx="1" />
+      <rect x="11" y="3" width="6" height="6" rx="1" />
+      <rect x="3" y="11" width="6" height="6" rx="1" />
+      <rect x="11" y="11" width="6" height="6" rx="1" />
+    </g>
+    <text x="64" y="31" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">UI / UX Design</text>
+    <text x="64" y="49" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Editorial Interfaces</text>
+  </g>
+</svg>

@@ -162,9 +162,10 @@ Browser extension concept (**CONTINUUM**) built to preserve working context from
   &nbsp;
 
 <a href="https://www.instagram.com/darshan._.ghodke_/">
-    <img src="https://cdn.simpleicons.org/instagram/E4405F"
-         alt="Follow Sudarshan Ghodke on Instagram"
-         width="30" />
+  <img
+    src="https://img.shields.io/badge/INSTAGRAM-161B22?style=for-the-badge&logo=instagram&logoColor=E4405F"
+    alt="Instagram"
+  />
 </a>
 </p>
 

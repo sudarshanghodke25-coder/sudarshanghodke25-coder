@@ -160,9 +160,12 @@ Browser extension concept (**CONTINUUM**) built to preserve working context from
     <img src="https://img.shields.io/badge/LinkedIn-Sudarshan_Ghodke-0D1117?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=161B22" alt="Connect with Sudarshan Ghodke on LinkedIn" />
   </a>
   &nbsp;
-  <a href="https://www.instagram.com/darshan_ghodke_/">
-    <img src="https://www.instagram.com/darshan._.ghodke_?evlk=ZzB3amEzZ2Qxcnoy" alt="Follow Sudarshan Ghodke on Instagram" />
-  </a>
+
+<a href="https://www.instagram.com/darshan._.ghodke_?evlk=ZzB3amEzZ2Qxcnoy">
+    <img src="https://cdn.simpleicons.org/instagram/E4405F"
+         alt="Follow Sudarshan Ghodke on Instagram"
+         width="30" />
+</a>
 </p>
 
 <br />

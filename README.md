@@ -161,7 +161,7 @@ Browser extension concept (**CONTINUUM**) built to preserve working context from
   </a>
   &nbsp;
   <a href="https://www.instagram.com/darshan_ghodke_/">
-    <img src="https://img.shields.io/badge/Instagram-darshan__ghodke__-0D1117?style=for-the-badge&logo=instagram&logoColor=E6EDF3&labelColor=161B22" alt="Follow Sudarshan Ghodke on Instagram" />
+    <img src="https://www.instagram.com/darshan._.ghodke_?evlk=ZzB3amEzZ2Qxcnoy" alt="Follow Sudarshan Ghodke on Instagram" />
   </a>
 </p>
 

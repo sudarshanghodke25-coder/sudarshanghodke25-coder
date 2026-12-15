@@ -161,7 +161,7 @@ Browser extension concept (**CONTINUUM**) built to preserve working context from
   </a>
   &nbsp;
 
-<a href="https://www.instagram.com/darshan._.ghodke_?evlk=ZzB3amEzZ2Qxcnoy">
+<a href="https://www.instagram.com/darshan._.ghodke_/">
     <img src="https://cdn.simpleicons.org/instagram/E4405F"
          alt="Follow Sudarshan Ghodke on Instagram"
          width="30" />
